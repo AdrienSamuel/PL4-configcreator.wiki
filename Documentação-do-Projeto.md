@@ -1,7 +1,5 @@
 Welcome to the PL4-configcreator wiki!
 
-# Documentação do Projeto
-
 ## 1. Apresentação do Projeto
 
 O "Configurador de PC" é uma aplicação web que permite aos usuários montar sua própria configuração de computador de forma simples e prática. Através de uma interface intuitiva, o usuário poderá selecionar os componentes desejados (CPU, GPU, memória RAM, placa-mãe, etc.), visualizar o preço total e receber sugestões dos melhores sites para comprar cada peça. O projeto visa facilitar o processo de escolha e compra para pessoas interessadas em montar ou atualizar seu computador.
